@@ -1,0 +1,18 @@
+{
+  "loader": "forge:composite",
+  "parent": "block/block",
+  "textures": {
+    "particle": "create_escalators:block/frame_andesite"
+  },
+  "children": {
+    "base": {
+      "parent": "create_escalators:block/ramp_base_andesite_lower"
+    },
+    "left": {
+      "parent": "create_escalators:block/half_rail_left_andesite_lower"
+    },
+    "right": {
+      "parent": "create_escalators:block/half_rail_right_andesite_lower"
+    }
+  }
+}

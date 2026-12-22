@@ -1,0 +1,85 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "floor": "create_escalators:block/walkway_floor",
+    "frame": "create_escalators:block/frame_steel",
+    "panel": "create_escalators:block/panel_steel",
+    "glass": "create_escalators:block/glass_panel",
+    "handrail": "create_escalators:block/handrail",
+    "particle": "create_escalators:block/frame_steel",
+    "step": "create_escalators:block/step",
+    "light": "create_escalators:block/light_strip",
+    "comb": "create_escalators:block/comb_plate"
+  },
+  "elements": [
+    {
+      "from": [
+        14,
+        16.5,
+        0
+      ],
+      "to": [
+        14.5,
+        17.5,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

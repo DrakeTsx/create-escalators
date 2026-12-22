@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_escalators:andesite_escalator"
+    },
+    {
+      "item": "create_escalators:andesite_escalator"
+    }
+  ],
+  "result": {
+    "item": "create_escalators:andesite_gentle_escalator"
+  }
+}

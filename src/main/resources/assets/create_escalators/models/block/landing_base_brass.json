@@ -1,0 +1,84 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "floor": "create_escalators:block/walkway_floor",
+    "frame": "create_escalators:block/frame_brass",
+    "panel": "create_escalators:block/panel_brass",
+    "glass": "create_escalators:block/glass_panel",
+    "handrail": "create_escalators:block/handrail",
+    "particle": "create_escalators:block/frame_brass",
+    "step": "create_escalators:block/step",
+    "light": "create_escalators:block/light_strip",
+    "comb": "create_escalators:block/comb_plate"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#comb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

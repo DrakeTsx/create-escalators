@@ -1,0 +1,660 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "create_escalators:block/gentle_escalator_base_steel_lower",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_lower",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_lower_glass",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_left_lower",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_lower",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_lower_glass",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_right_lower",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "create_escalators:block/gentle_escalator_base_steel_upper",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_upper",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_upper_glass",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_left_upper",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_upper",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_upper_glass",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_right_upper",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "create_escalators:block/gentle_escalator_base_steel_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_lower_glass",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_left_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_lower_glass",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_right_lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "create_escalators:block/gentle_escalator_base_steel_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_upper_glass",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_left_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_upper_glass",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_right_upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "create_escalators:block/gentle_escalator_base_steel_lower",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_lower",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_lower_glass",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_left_lower",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_lower",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_lower_glass",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_right_lower",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "create_escalators:block/gentle_escalator_base_steel_upper",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_upper",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_upper_glass",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_left_upper",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_upper",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_upper_glass",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_right_upper",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "create_escalators:block/gentle_escalator_base_steel_lower",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_lower",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_lower_glass",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_left_lower",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_lower",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_lower_glass",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_right_lower",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "create_escalators:block/gentle_escalator_base_steel_upper",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_upper",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_left_steel_upper_glass",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_left_upper",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_upper",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_rail_right_steel_upper_glass",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/half_light_right_upper",
+        "y": 270
+      }
+    }
+  ]
+}

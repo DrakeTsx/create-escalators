@@ -1,0 +1,94 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "floor": "create_escalators:block/walkway_floor",
+    "frame": "create_escalators:block/frame_andesite",
+    "panel": "create_escalators:block/panel_andesite",
+    "glass": "create_escalators:block/glass_panel",
+    "handrail": "create_escalators:block/handrail",
+    "particle": "create_escalators:block/frame_andesite",
+    "step": "create_escalators:block/step",
+    "light": "create_escalators:block/light_strip",
+    "comb": "create_escalators:block/comb_plate"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0.7,
+        -4
+      ],
+      "to": [
+        16,
+        6.7,
+        20
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          3.7,
+          8
+        ],
+        "axis": "x",
+        "angle": -45,
+        "rescale": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "create_escalators:escalator",
+    "create_escalators:walkway",
+    "create_escalators:gentle_escalator",
+    "create_escalators:ramp",
+    "create_escalators:landing",
+    "create_escalators:andesite_escalator",
+    "create_escalators:andesite_walkway",
+    "create_escalators:andesite_gentle_escalator",
+    "create_escalators:andesite_ramp",
+    "create_escalators:andesite_landing",
+    "create_escalators:brass_escalator",
+    "create_escalators:brass_walkway",
+    "create_escalators:brass_gentle_escalator",
+    "create_escalators:brass_ramp",
+    "create_escalators:brass_landing",
+    "create_escalators:copper_escalator",
+    "create_escalators:copper_walkway",
+    "create_escalators:copper_gentle_escalator",
+    "create_escalators:copper_ramp",
+    "create_escalators:copper_landing",
+    "create_escalators:escalator_indicator"
+  ]
+}

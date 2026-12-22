@@ -1,0 +1,368 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "floor": "create_escalators:block/walkway_floor",
+    "frame": "create_escalators:block/frame_brass",
+    "panel": "create_escalators:block/panel_brass",
+    "glass": "create_escalators:block/glass_panel",
+    "handrail": "create_escalators:block/handrail",
+    "particle": "create_escalators:block/frame_brass",
+    "step": "create_escalators:block/step",
+    "light": "create_escalators:block/light_strip",
+    "comb": "create_escalators:block/comb_plate"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#floor",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#frame",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        4,
+        0
+      ],
+      "to": [
+        15.5,
+        18,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        18,
+        0
+      ],
+      "to": [
+        16,
+        20,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0.5,
+        4,
+        0
+      ],
+      "to": [
+        1.5,
+        18,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#panel",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        18,
+        0
+      ],
+      "to": [
+        2,
+        20,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#handrail",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

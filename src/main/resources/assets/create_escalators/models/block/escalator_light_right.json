@@ -1,0 +1,95 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "floor": "create_escalators:block/walkway_floor",
+    "frame": "create_escalators:block/frame_steel",
+    "panel": "create_escalators:block/panel_steel",
+    "glass": "create_escalators:block/glass_panel",
+    "handrail": "create_escalators:block/handrail",
+    "particle": "create_escalators:block/frame_steel",
+    "step": "create_escalators:block/step",
+    "light": "create_escalators:block/light_strip",
+    "comb": "create_escalators:block/comb_plate"
+  },
+  "elements": [
+    {
+      "from": [
+        1.5,
+        22.5,
+        -4
+      ],
+      "to": [
+        2.0,
+        23.5,
+        20
+      ],
+      "faces": {
+        "north": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          1.75,
+          23,
+          8
+        ],
+        "axis": "x",
+        "angle": -45,
+        "rescale": false
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

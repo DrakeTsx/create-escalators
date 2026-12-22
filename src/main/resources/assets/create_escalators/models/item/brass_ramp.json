@@ -1,0 +1,18 @@
+{
+  "loader": "forge:composite",
+  "parent": "block/block",
+  "textures": {
+    "particle": "create_escalators:block/frame_brass"
+  },
+  "children": {
+    "base": {
+      "parent": "create_escalators:block/ramp_base_brass_lower"
+    },
+    "left": {
+      "parent": "create_escalators:block/half_rail_left_brass_lower"
+    },
+    "right": {
+      "parent": "create_escalators:block/half_rail_right_brass_lower"
+    }
+  }
+}

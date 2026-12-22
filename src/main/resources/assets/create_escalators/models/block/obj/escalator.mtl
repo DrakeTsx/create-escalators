@@ -1,0 +1,20 @@
+newmtl panel
+map_Kd #panel
+forge_TintIndex -1
+
+newmtl frame
+map_Kd #frame
+forge_TintIndex -1
+
+newmtl handrail
+map_Kd #handrail
+forge_TintIndex 0
+
+newmtl light
+map_Kd #light
+forge_TintIndex -1
+
+newmtl top
+map_Kd #top
+forge_TintIndex -1
+

@@ -1,0 +1,18 @@
+{
+  "loader": "forge:composite",
+  "parent": "block/block",
+  "textures": {
+    "particle": "create_escalators:block/frame_copper"
+  },
+  "children": {
+    "base": {
+      "parent": "create_escalators:block/gentle_escalator_base_copper_lower"
+    },
+    "left": {
+      "parent": "create_escalators:block/half_rail_left_copper_lower"
+    },
+    "right": {
+      "parent": "create_escalators:block/half_rail_right_copper_lower"
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_base_andesite",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_left_andesite",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_left_andesite_glass",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_light_left",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_right_andesite",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_right_andesite_glass",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_light_right",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_base_andesite",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_left_andesite",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_left_andesite_glass",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_light_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_right_andesite",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_right_andesite_glass",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_light_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_base_andesite",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_left_andesite",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_left_andesite_glass",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_light_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_right_andesite",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_right_andesite_glass",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_light_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_base_andesite",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "rails": "both|left",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_left_andesite",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "rails": "both|left",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_left_andesite_glass",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "rails": "both|left",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_light_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "rails": "both|right",
+        "glass": "false"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_right_andesite",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "rails": "both|right",
+        "glass": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_rail_right_andesite_glass",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "rails": "both|right",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "create_escalators:block/walkway_light_right",
+        "y": 270
+      }
+    }
+  ]
+}
